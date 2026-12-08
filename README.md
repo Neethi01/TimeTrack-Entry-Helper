@@ -1,6 +1,6 @@
 # TimeTrack Entry Helper
 
-TimeTrack Entry Helper is a Windows app that helps you remember your day when you fill out a TimeTrack entry. Select a date to see the projects and screens you worked on in Visual Studio and Visual Studio Code, alongside the meetings and events scheduled in Outlook. Use these reminders to decide what to enter; the helper does not calculate or submit your hours.
+TimeTrack Entry Helper is a Windows app that helps you remember your day when you fill out a TimeTrack entry. With **Follow TimeTrack date** turned on, the helper automatically shows the day you select in the TimeTrack application. When you change dates in TimeTrack, the helper updates to show that day's projects and screens from Visual Studio and Visual Studio Code, alongside meetings and events scheduled in Outlook. Use these reminders to decide what to enter; the helper does not calculate or submit your hours.
 
 ## Getting started
 
